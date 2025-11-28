@@ -1,0 +1,129 @@
+html, body {
+    background: url("../img/EllipseBottom.png") right bottom no-repeat;
+	min-height: 100vh;
+}
+.hide {
+	display: none !important;
+}
+
+.header {
+	height: 84px;
+	width: 100%;
+	background: url("../img/EllipseTop.png") left top no-repeat;
+	box-sizing: border-box;
+	border: 1px solid white;
+}
+.header .logo {
+	padding: 20px 120px;
+	
+}
+.header .logo img {
+	width: 186px;
+	height: 36px;
+}
+
+
+.section1 {
+	
+	width: 100%;
+	background: url("../img/EllipseTop.png") left top no-repeat;
+	padding-top: 200px;
+}
+
+.section1 .loader_container {
+	padding-top: 250px;
+	font-size: 0px;
+	height: 100px;
+	width: 198px;
+	margin: 0 auto;
+	position: relative;
+}
+
+.section1 .loader_container .loader {
+	height: 0px;
+	width: 12px;
+	border-radius: 10px;
+	position: absolute;
+	top: 50px;
+	margin: 5px;
+	background: url("../img/loader_gradient.png") center top;
+	background-size: 100% auto;
+	transition: all 1s;
+	transform: translateY(-50%);
+}
+.section1 .loader_container .loader1{
+	left: 0px;
+}
+.section1 .loader_container .loader2{
+	left: 22px;
+}
+.section1 .loader_container .loader3{
+	left: 44px;
+}
+.section1 .loader_container .loader4{
+	left: 66px;
+}
+.section1 .loader_container .loader5{
+	left: 88px;
+}
+.section1 .loader_container .loader6{
+	left: 110px;
+}
+.section1 .loader_container .loader7{
+	left: 132px;
+}
+.section1 .loader_container .loader8{
+	left: 154px;
+}
+.section1 .loader_container .loader9{
+	left: 176px;
+}
+.section1 .loader_container .loader_active {
+	height: 100px;
+}
+
+
+
+
+.section2 {
+	
+	width: 100%;
+	background: url("../img/EllipseTop.png") left top no-repeat;
+	min-height: 100vh;
+}
+.section2 .text_p {
+	font-size: 32px;
+	text-align: center;
+	padding: 200px 100px; 
+	position: relative;
+	width: 500px;
+	margin: auto;
+}
+.section2 .text_p:before {
+	content: url("../img/logoText.png");
+	position: absolute;
+	top: 260px;
+	left: 257px;
+	width: 186px;
+	height: 36px;
+	z-index: 2;
+}
+.section2 .text_p:after {
+	content: "";
+	background: white;
+	opacity: 0.7;
+	position: absolute;
+	top: 260px;
+	left: 257px;
+	width: 186px;
+	height: 36px;
+	z-index: 1;
+}
+
+
+
+@media (max-width: 960px) {
+    .header .logo {
+		padding: 20px;
+	}
+}
